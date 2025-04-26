@@ -1,0 +1,9 @@
+# Credenciais
+google_drive_creds.json
+google_drive_token.json
+finance_data.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
