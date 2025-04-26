@@ -1,0 +1,24 @@
+cade-minha-grana/  
+│  
+├── src/  
+│   ├── __init__.py  
+│   ├── main.py               # Código principal  
+│   ├── finance_manager.py    # Lógica financeira  
+│   ├── drive_integration.py  # Backup no Google Drive  
+│   └── utils.py              # Funções auxiliares  
+│  
+├── assets/  
+│   ├── icons/                # Ícones do app  
+│   └── screenshots/          # Capturas de tela  
+│  
+├── docs/  
+│   ├── user_guide.md         # Manual do usuário  
+│   └── developer_guide.md    # Documentação técnica  
+│  
+├── tests/  
+│   └── test_finance.py       # Testes unitários  
+│  
+├── .gitignore  
+├── LICENSE  
+├── README.md  
+└── requirements.txt  
