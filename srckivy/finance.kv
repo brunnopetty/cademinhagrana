@@ -1,0 +1,56 @@
+#:import FinanceManager finance_manager.FinanceManager
+#:import utils utils
+
+<ExpenseRow@BoxLayout>:
+    orientation: 'horizontal'
+    size_hint_y: None
+    height: '50dp'
+    
+    Label:
+        text: root.nome
+        size_hint_x: 0.4
+    
+    Label:
+        text: 'R$ {:.2f}'.format(root.valor_total)
+        size_hint_x: 0.3
+    
+    Button:
+        text: 'Editar'
+        size_hint_x: 0.15
+        on_press: root.editar_gasto()
+    
+    Button:
+        text: 'Excluir'
+        size_hint_x: 0.15
+        on_press: root.excluir_gasto()
+
+FinanceManager:
+    orientation: 'vertical'
+    spacing: '10dp'
+    padding: '20dp'
+    
+    BoxLayout:
+        size_hint_y: 0.1
+        spacing: '10dp'
+        
+        Label:
+            text: 'Saldo Atual:'
+            color: 0.5, 0.3, 0.8, 1
+        
+        Label:
+            text: 'R$ {:.2f}'.format(app.root.saldo)
+            color: 0.9, 0.5, 0, 1
+    
+    Button:
+        text: '+ Adicionar Gasto'
+        size_hint_y: 0.1
+        background_color: 0.9, 0.5, 0, 1
+        on_press: app.root.mostrar_popup_gasto()
+    
+    ScrollView:
+        GridLayout:
+            id: gastos_container
+            cols: 1
+            size_hint_y: None
+            height: self.minimum_height
+            spacing: '10dp'
