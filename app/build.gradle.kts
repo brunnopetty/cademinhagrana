@@ -4,14 +4,12 @@ plugins {
   alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.roborazzi)
   alias(libs.plugins.secrets)
-  alias(libs.plugins.google.services) apply false
 }
 
 // O APK de uso diário ("otimizado") é sempre o ".previa", que é o app instalado no celular.
 // Com outro ID, o Android instalaria um segundo aplicativo em vez de atualizar.
 val parallelInstall = providers.gradleProperty("cmgParallelInstall").orNull == "true" ||
   gradle.startParameter.taskNames.any { it.contains("otimizado", ignoreCase = true) }
-if (!parallelInstall) apply(plugin = "com.google.gms.google-services")
 
 android {
   namespace = "com.example"
@@ -23,8 +21,8 @@ android {
     targetSdk = 36
     manifestPlaceholders["cmgAppLabel"] = "@string/app_name"
     manifestPlaceholders["cmgQuickAddTask"] = "com.aistudio.gastospessoais.quickadd"
-    versionCode = 29
-    versionName = "2.4.2"
+    versionCode = 30
+    versionName = "2.4.3"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
@@ -123,7 +121,6 @@ dependencies {
   implementation(libs.androidx.room.runtime)
   // implementation(libs.coil.compose)
   // implementation(libs.converter.moshi)
-  // implementation(libs.firebase.ai)
   implementation(libs.kotlinx.coroutines.android)
   implementation(libs.kotlinx.coroutines.core)
   // implementation(libs.logging.interceptor)

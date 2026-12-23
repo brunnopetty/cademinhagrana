@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 2.4.3
+- Limpeza interna: o Firebase não era mais usado e foi removido (`google-services.json`, `firebase-applet-config.json`, plugin `google-services` e o workflow de distribuição). Nenhuma mudança visível no app.
+
 ## 2.4.2
 - Trocar de aba arrastando a tela para os lados (Início, Extrato, Análises, Ajustes). A pílula da barra acompanha o dedo.
 - A barra inferior mostra o nome só da aba atual; as outras ficam só com o ícone.

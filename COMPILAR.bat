@@ -1,16 +1,16 @@
 @echo off
 setlocal EnableExtensions EnableDelayedExpansion
 cd /d "%~dp0"
-title Cade Minha Grana? 2.4.2 - Compilador Android
+title Cade Minha Grana? 2.4.3 - Compilador Android
 
 echo.
 echo ============================================================
-echo   CADE MINHA GRANA? 2.4.2 - COMPILACAO (ATUALIZACAO)
+echo   CADE MINHA GRANA? 2.4.3 - COMPILACAO (ATUALIZACAO)
 echo ============================================================
 echo.
 echo  - Mesma assinatura (debug.keystore) e mesmo ID do app:
 echo    o APK gerado ATUALIZA o app instalado, sem perder dados.
-echo  - versionCode 29 (maior que o anterior, 28).
+echo  - versionCode 30 (maior que o anterior, 29).
 echo.
 
 rem ---------- Java ----------
@@ -75,7 +75,7 @@ if not exist "%APK%" (
     goto :erro
 )
 
-set "FINAL_APK=%CD%\Cade_Minha_Grana_2.4.2.apk"
+set "FINAL_APK=%CD%\Cade_Minha_Grana_2.4.3.apk"
 copy /y "%APK%" "%FINAL_APK%" >nul
 
 echo.
@@ -106,7 +106,7 @@ if exist "%ADB%" (
 )
 
 explorer /select,"%FINAL_APK%"
-echo Copie o arquivo Cade_Minha_Grana_2.4.2.apk para o celular e toque
+echo Copie o arquivo Cade_Minha_Grana_2.4.3.apk para o celular e toque
 echo nele para ATUALIZAR o app (seus dados sao mantidos).
 echo.
 pause

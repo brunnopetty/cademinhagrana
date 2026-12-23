@@ -8,7 +8,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-v10-5A3EDC)
-![Versão](https://img.shields.io/badge/vers%C3%A3o-2.4.2-5A3EDC)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-2.4.3-5A3EDC)
 
 **Gerenciador financeiro pessoal para Android, feito para funcionar offline.**<br>
 Lançamentos, cartões, parcelas, orçamento e análises, sem criar conta e sem anúncios.
@@ -158,6 +158,7 @@ A suíte usa Robolectric. No Windows, parte dos testes que gravam arquivos ou ab
 
 | Versão | O que mudou |
 | --- | --- |
+| **2.4.3** | Limpeza interna: remove restos do Firebase (arquivos de configuração, plugin e automação do GitHub). O app não muda para quem usa. |
 | **2.4.2** | Troca de aba arrastando a tela; a barra inferior mostra só o nome da aba atual; botão X para apagar a descrição na revisão do Nubank. |
 | **2.4.1** | O APK de uso diário passa a ter sempre o ID `.previa`, o mesmo das versões anteriores (corrige a 2.4.0, que não atualizava). |
 | **2.4.0** | Nova tela de revisão de compras do Nubank e filtro por palavras nas configurações. |
