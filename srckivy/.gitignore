@@ -1,7 +1,0 @@
-*.pyc
-pycache/
-venv/
-*.json
-*.log
-*.db
-*.DS_Store

@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Cadê Minha Grana?</string>
+    <string name="widget_description">Registrar gastos rapidamente via Pix ou Débito diretamente da tela inicial.</string>
+    <string name="settings_categories_title">Categorias</string>
+    <string name="settings_categories_subtitle">Adicione, edite ou remova categorias de gastos e receitas</string>
+    <string name="settings_backup_title">Backup Local e Google Drive (.json / .db)</string>
+    <string name="settings_backup_subtitle">Exporte ou restaure todo o banco SQLite (Room) manualmente</string>
+    <string name="local_db_status_active">Banco Local Room Ativo • 100% Offline</string>
+    <string name="category_manager_title">Gerenciar Categorias</string>
+    <string name="category_add_button">Nova Categoria</string>
+    <string name="drive_auto_backup_section_title">Backup Automático na Nuvem</string>
+    <string name="drive_auto_backup_card_title">Google Drive</string>
+    <string name="drive_auto_backup_card_subtitle">Cópia automática na sua conta Google</string>
+    <string name="drive_connect_button">Conectar ao Google Drive</string>
+    <string name="drive_disconnect_button">Desconectar</string>
+    <string name="drive_connected_label">Conta conectada</string>
+    <string name="drive_auto_toggle_title">Ativar backup automático</string>
+    <string name="drive_auto_toggle_subtitle">Envia em segundo plano quando houver internet</string>
+    <string name="drive_on_change_label">Ao alterar dados</string>
+    <string name="drive_freq_daily_label">Diário</string>
+    <string name="drive_freq_weekly_label">Semanal</string>
+    <string name="drive_backup_now_button">Fazer backup agora</string>
+    <string name="drive_restore_button">Restaurar do Drive</string>
+    <string name="drive_restore_dialog_title">Restaurar backup do Google Drive?</string>
+    <string name="drive_restore_dialog_message">Escolha se deseja substituir os lançamentos atuais deste aparelho pelos dados salvos no Google Drive ou mesclá-los.</string>
+    <string name="drive_restore_replace_option">Substituir atuais</string>
+    <string name="drive_restore_merge_option">Mesclar dados</string>
+    <string name="drive_restore_confirm_button">Restaurar agora</string>
+    <string name="drive_cancel_button">Cancelar</string>
+    <string name="drive_folder_hint">Pasta no Drive: Cadê Minha Grana - Backups</string>
+    <string name="drive_privacy_hint">O app só acessa o arquivo que ele mesmo criou. Para uma cópia com senha, use o Backup neste aparelho.</string>
+    <string name="diagnostics_section_title">Diagnóstico e Estabilidade</string>
+    <string name="diagnostics_card_title">Diagnóstico</string>
+    <string name="diagnostics_card_subtitle_clean">Nenhuma falha registrada</string>
+    <string name="diagnostics_open_btn">Abrir diagnóstico</string>
+    <string name="diagnostics_copy_report_btn">Copiar relatório</string>
+    <string name="diagnostics_clear_history_btn">Limpar histórico</string>
+    <string name="crash_recovery_title">O app se recuperou de um erro</string>
+    <string name="crash_recovery_subtitle">Seus dados locais continuam salvos em segurança. Você pode copiar o relatório técnico abaixo (ele também ficará salvo em Ajustes &gt; Diagnóstico) ou continuar para o aplicativo.</string>
+    <string name="crash_recovery_copy_btn">Copiar relatório de erro</string>
+    <string name="crash_recovery_continue_btn">Continuar</string>
+    <string name="reminder_section_title">Lembrete de pagamento</string>
+    <string name="reminder_subtitle_installment">Notifica todo mês até a última parcela</string>
+    <string name="reminder_subtitle_recurring">Repete mensalmente no dia escolhido</string>
+    <string name="reminder_subtitle_one_off">Notifica uma única vez no vencimento</string>
+    <string name="reminder_badge_day_format">Dia %1$d</string>
+    <string name="reminder_badge_content_desc">Lembrete ativo para o dia %1$d</string>
+    <string name="reminder_notification_title">Lembrete de pagamento</string>
+    <string name="reminder_notification_installment_body">%1$s — Parcela %2$d/%3$d • %4$s vence hoje.</string>
+    <string name="reminder_notification_single_body">%1$s • %2$s vence hoje.</string>
+    <string name="reminder_scheduled_toast_format">Lembrete agendado para: %1$s</string>
+    <string name="reminder_expired_window_toast">O dia escolhido já passou para o período desta despesa.</string>
+
+    <!-- Cadê Minha Grana? 2.0 Navigation & Core UI -->
+    <string name="nav_home">Início</string>
+    <string name="nav_transactions">Movimentações</string>
+    <string name="nav_analytics">Análises</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="fab_quick_add_desc">Novo lançamento</string>
+    <string name="privacy_hide_values">Ocultar valores</string>
+    <string name="privacy_show_values">Mostrar valores</string>
+    <string name="home_month_balance_label">Resultado do mês</string>
+    <string name="home_competence_hint">Competência financeira • Receitas menos despesas alocadas</string>
+    <string name="widget_pill_title">Novo gasto</string>
+    <string name="widget_pill_subtitle">Toque para lançar gasto</string>
+    <string name="widget_quick_add_title">Novo gasto</string>
+    <string name="widget_quick_add_subtitle">Toque para lançar gasto</string>
+
+    <!-- Lote 0.4.4 Pending Purchase Notifications -->
+    <string name="pending_notif_channel_name">Compras aguardando revisão</string>
+    <string name="pending_notif_channel_desc">Avisos locais quando uma nova compra ou movimentação do Nubank aguarda sua revisão e confirmação.</string>
+    <string name="pending_notif_title_purchase">Nova compra aguardando revisão</string>
+    <string name="pending_notif_title_generic">Nova movimentação aguardando revisão</string>
+    <string name="pending_notif_action_review">Revisar compra</string>
+    <string name="pending_notif_public_text">Você tem uma movimentação aguardando revisão</string>
+    <string name="pending_notif_summary_title">Compras aguardando revisão</string>
+</resources>

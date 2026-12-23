@@ -1,0 +1,6 @@
+{
+  "name": "Cadê Minha Grana?",
+  "description": "Gerenciador financeiro pessoal premium, inteligente e offline para controlar o presente, compreender o passado e projetar o futuro em R$.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

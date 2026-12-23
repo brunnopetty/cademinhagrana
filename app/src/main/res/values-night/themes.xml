@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/cmg_window_background</item>
+        <item name="android:colorAccent">@color/cmg_brand_violet</item>
+    </style>
+</resources>

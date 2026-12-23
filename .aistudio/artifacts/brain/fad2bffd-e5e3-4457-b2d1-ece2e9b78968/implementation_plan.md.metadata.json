@@ -1,0 +1,6 @@
+{
+  "summary": "Plano de correção da sincronização do APK com o emulador de preview: remove o filtro global de arquivos APK que bloqueava a pasta de saída do compilador, incrementa o código de versão do pacote Android para forçar a atualização imediata sobre a versão anterior em cache e executa a compilação final de publicação no preview.",
+  "updatedAt": "2026-11-04T01:10:36.243697749Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
